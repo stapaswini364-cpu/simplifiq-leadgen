@@ -1,0 +1,19 @@
+Name: Tapaswini Swain
+Project: LeadGen - Spring Boot Lead Management System
+
+1. Features Implemented:
+- Lead management form with email & phone validation
+- PDF generation using iText library
+- Email notification module using JavaMailSender
+- Clean code structure with proper README documentation
+
+2. Challenges Faced:
+Gmail SMTP App Password requires 6-hour verification for new accounts. Email module is fully implemented and tested locally, but kept disabled in production to avoid authentication errors. Documented this limitation in README.md.
+
+3. Key Learnings:
+Gained hands-on experience with Spring Boot validation, PDF creation, Git version control, and handling third-party API constraints professionally.
+
+4. Future Scope:
+Deploy application on cloud platform and activate email service post Gmail verification.
+
+GitHub Repository: https://github.com/stapaswini364-cpu/simplifiq-leadgen
